@@ -5,3 +5,6 @@
 Website: https://zk-smart-tools.github.io/
 
 GitHub Pages: main branch, / (root).
+
+## Mobile app (PWA)
+Install from Android Chrome or iPhone Safari using the browser install/Add to Home Screen option. The app shell and built-in tools can open offline after the initial cache succeeds; CDN-dependent PDF conversions may require internet. This is a web app, not a native APK or App Store listing.

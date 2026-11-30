@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "ZK Smart Tools",
+  "short_name": "ZK Tools",
+  "description": "26 free PDF, document and productivity utilities.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#111c39",
+  "theme_color": "#111c39",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
