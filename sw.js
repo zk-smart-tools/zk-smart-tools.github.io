@@ -1,6 +1,6 @@
 'use strict';
-const CACHE='zk-smart-tools-shell-v4.2-logo2';
-const SHELL=['/','/index.html','/logo.svg','/manifest.webmanifest','/zk-logo-192.png','/zk-logo-512.png'];
+const CACHE='zk-smart-tools-shell-v4.2-hdlogo3';
+const SHELL=['/','/index.html','/logo.svg','/manifest.webmanifest','/zk-logo-hd-192.png','/zk-logo-hd-512.png','/zk-logo-hd-maskable.png'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('zk-smart-tools-shell-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener('fetch',event=>{
