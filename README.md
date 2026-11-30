@@ -1,6 +1,6 @@
 # ZK Smart Tools
 
-14 free browser-based utilities. No mandatory login, paid API or server-side file processing.
+10 free browser-based utilities. No mandatory login, paid API or server-side file processing.
 
 Website: https://zk-smart-tools.github.io/
 
