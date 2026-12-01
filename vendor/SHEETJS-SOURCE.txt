@@ -1,0 +1,4 @@
+SheetJS Community Edition 0.20.3, Apache-2.0.
+Source https://github.com/JamoCA/wddx-tools/tree/840850545569ae7fd996bcf338dec8fb0b38f495
+Upstream https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js
+Upstream CDN inaccessible; runtime version and read/write formats tested. Not independently verified against upstream bytes.
